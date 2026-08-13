@@ -1,0 +1,11 @@
+{
+  "name": ".",
+  "version": "0.1.0",
+  "description": "A minimalist markdown note-taking app with tags and search.",
+  "scripts": {
+    "dev": "echo \"dev server not yet configured\"",
+    "build": "echo \"build not yet configured\"",
+    "test": "echo \"no tests yet\""
+  },
+  "license": "MIT"
+}
